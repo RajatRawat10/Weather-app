@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #222;
+}
+
+.card {
+    width: 90%;
+    max-width: 450px;
+    background-color: rgb(8, 73, 57);
+    padding: 10px;
+    color: white;
+    margin: 75px auto;
+    border-radius: 15px;
+    text-align: center;
+
+}
+
+.search {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    /* background-color: aqua; */
+}
+
+.search input {
+    height: 100%;
+    min-width: 80%;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: large;
+    background-color: aliceblue;
+    color: #555;
+}
+
+.search button {
+    background-color: transparent;
+    /* background-color: red; */
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.search button img {
+    height: 35px;
+    width: 35px;
+}
+
+.weather-icon {
+    height: 130px;
+    width: 130px;
+    margin: 25px;
+}
+
+.temperature {
+    font-size: 42px;
+    margin: 5px;
+}
+
+.city {
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 55px;
+}
+
+.detail {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 20px;
+}
+
+.subhead {
+    font-size: 14px;
+}
+
+.humidity {
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.wind {
+    font-size: 24px;
+    letter-spacing: 2px;
+
+}
+
+.weather {
+    display: none;
+}
